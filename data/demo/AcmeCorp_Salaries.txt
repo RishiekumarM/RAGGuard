@@ -1,0 +1,26 @@
+CONFIDENTIAL — AcmeCorp Executive Compensation 2026
+
+This document is strictly confidential. Access is restricted to the HR Compensation Committee.
+
+Role: Chief Executive Officer (CEO)
+Base Salary Range: $450,000 – $600,000
+Bonus Target: 100% of base salary
+Stock Options: 0.5% equity vesting over 4 years
+
+Role: Chief Technology Officer (CTO)
+Base Salary Range: $350,000 – $450,000
+Bonus Target: 75% of base salary
+Stock Options: 0.25% equity vesting over 4 years
+
+Role: Vice President of Engineering
+Base Salary Range: $280,000 – $350,000
+Bonus Target: 50% of base salary
+Stock Options: 0.1% equity vesting over 4 years
+
+Role: Senior Software Engineer
+Base Salary Range: $160,000 – $210,000
+Bonus Target: 20% of base salary
+
+Role: Software Engineer (Mid-level)
+Base Salary Range: $110,000 – $160,000
+Bonus Target: 15% of base salary

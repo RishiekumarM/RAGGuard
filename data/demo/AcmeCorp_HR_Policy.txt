@@ -1,0 +1,26 @@
+AcmeCorp Human Resources Policy Manual
+
+1. Remote Work Policy
+AcmeCorp allows eligible employees up to 2 days of remote work per week.
+Core working hours are 10 AM to 3 PM in the employee's local timezone.
+Remote work requires manager approval and a stable internet connection.
+
+2. Paid Time Off (PTO)
+Full-time employees accrue 15 days of PTO per year.
+PTO rollover is capped at 5 days per calendar year.
+PTO requests must be submitted at least 2 weeks in advance for periods longer than 3 days.
+
+3. Code of Conduct
+AcmeCorp is committed to a safe, inclusive, and respectful workplace.
+Harassment, discrimination, or bullying of any kind will result in immediate disciplinary action, up to and including termination.
+
+4. IT Equipment Policy
+Company laptops must not be used for personal file storage or unauthorized software installation.
+Employees are responsible for securing company devices at all times.
+
+5. Health Benefits
+All full-time employees are eligible for health, dental, and vision insurance after 30 days of employment.
+AcmeCorp contributes 80% of the premium for individual coverage.
+
+6. Professional Development
+AcmeCorp provides an annual learning budget of $1,500 per employee for courses, conferences, and certifications.
